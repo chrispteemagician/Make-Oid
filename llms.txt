@@ -1,0 +1,8 @@
+# Make-Oid
+
+The starter kit for the FeelFamous -Oid ecosystem. Fork this to build your
+own AI-powered identification tool for any topic — free to use, free to
+build with. Built by Chris P Taylor (Doc Strange). Just trying to be useful.
+One ember at a time.
+
+Part of the FeelFamous ecosystem: https://feelfamous.co.uk

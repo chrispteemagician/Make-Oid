@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- CUSTOMIZE: title/description -->
+<title>Open your free page | YourOID</title>
+<style>
+  body { font-family: -apple-system, sans-serif; background: #0f0f0f; color: #f1f5f9; margin: 0; }
+  .container { max-width: 480px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 1.6rem; }
+  p { color: #94a3b8; line-height: 1.6; }
+  label { display: block; margin: 16px 0 6px; font-weight: 600; }
+  input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #1a1a1a; color: #f1f5f9; }
+  button { margin-top: 20px; width: 100%; padding: 14px; border-radius: 10px; border: none; background: #f97316; color: #000; font-weight: 700; cursor: pointer; }
+  a { color: #f97316; }
+</style>
+</head>
+<body>
+<div class="container">
+  <a href="/">&larr; Back</a>
+  <h1>Open your free page</h1>
+  <p>
+    A hosted page in the village — free, no card, no catch. This is a
+    starter form; wire the submit handler up to a database (Supabase is
+    what every other -oid in this ecosystem uses, but any works) before it
+    actually stores anything.
+  </p>
+  <form id="signupForm">
+    <label for="name">Your name</label>
+    <input type="text" id="name" required>
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+    <button type="submit">Open my page</button>
+  </form>
+  <p id="status"></p>
+</div>
+<script>
+document.getElementById('signupForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const status = document.getElementById('status');
+  status.textContent = 'This form is a starting point — wire it up to /.netlify/functions/hamlet-welcome (see that file) and a database before it actually saves anyone.';
+});
+</script>
+</body>
+</html>
