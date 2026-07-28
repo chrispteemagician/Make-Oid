@@ -1,3 +1,5 @@
+const { signSession } = require('./lib/verify-session');
+
 exports.handler = async (event) => {
     const headers = {
         'Access-Control-Allow-Origin': '*',
@@ -66,10 +68,15 @@ exports.handler = async (event) => {
             if (tier) { isPro = true; break; }
         }
 
+        // Signed so nothing downstream can forge a tier by editing the
+        // client-stored session directly — see lib/verify-session.js.
+        const expires = Date.now() + (24 * 60 * 60 * 1000); // 24hr, adjust to taste
+        const session = signSession({ tier, expires });
+
         return {
             statusCode: 200,
             headers,
-            body: JSON.stringify({ isPro, tier })
+            body: JSON.stringify({ isPro, tier, expires, sig: session.sig })
         };
 
     } catch (err) {
