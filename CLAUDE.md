@@ -69,6 +69,10 @@ default here is open, and a gate should only ever sit in front of a genuine
 ongoing cost (a hosted public page, for instance), never in front of the
 tool itself.
 
+Mechanical de-gating process (for grepping/removing an existing gate,
+sorting bucket-1-vs-bucket-2 perks, honesty-box copy): DocBrain
+`tech/free-to-use-degate-skill.md`.
+
 ## Voice & tone, if writing outward-facing copy
 
 State the plain fact once, let it carry the weight. No cast villain, no
@@ -77,6 +81,8 @@ what's true ("domination", "extraction", "manifesto", "revolution"). This
 is the house style across every -oid — worth keeping if the forker wants
 their site to sound like part of the same family, but ultimately their
 call on their own fork.
+
+Full history/rationale: DocBrain `concepts/ecosystem-voice-and-tone.md`.
 
 ## The security layer — keep it, don't strip it for convenience
 
