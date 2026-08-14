@@ -91,7 +91,7 @@ stamps, houseplants, whatever else exists by then.
 
 To get listed: reach out to Chris directly —
 [chris@chrisptee.co.uk](mailto:chris@chrisptee.co.uk) or
-[wa.me/447976884254](https://wa.me/447976884254) — with a link to your live
+[signal.me/#p/+447976884254](https://signal.me/#p/+447976884254) — with a link to your live
 site and a line about what it does. There's no automated registration flow
 yet (this is a young kit — if you're reading this and that's still true,
 it's still true because nobody's built it yet, not because it's gatekept).
