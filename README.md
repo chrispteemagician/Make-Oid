@@ -17,7 +17,6 @@ it up and build the rest with you.
 
 - A working "upload a photo, get an AI identification" tool (Google Gemini vision)
 - A chatbot character template — give it a name, a voice, a personality
-- Patreon membership tiers, already wired (Villager / Elder / Founder)
 - A security layer — prompt injection defence, EXIF stripping, rate-sane logging
 - A "hamlet" system — a free hosted page for anyone who joins your village
 - A link back to the FeelFamous Hub, so people can find you and you can find them
@@ -43,12 +42,7 @@ you know what you're building.
 4. **Deploy to Netlify** (free tier is plenty to start): connect your GitHub
    fork, set the `GEMINI_API_KEY` environment variable, deploy. Push to
    `main` from then on and it redeploys itself.
-5. **(Optional) Wire up Patreon** — if you want membership tiers, register
-   an app at [Patreon's developer portal](https://www.patreon.com/portal/registration/register-clients)
-   and set `PATREON_CLIENT_ID` / `PATREON_CLIENT_SECRET` / `PATREON_REDIRECT_URI`
-   / `PATREON_CAMPAIGN_ID`. If you don't want memberships, just leave the
-   Patreon button unwired — nothing else in the app depends on it.
-6. **Ask an AI coding assistant for help** if any of this is unfamiliar —
+5. **Ask an AI coding assistant for help** if any of this is unfamiliar —
    this repo's `CLAUDE.md` is written so Claude Code (or similar) can pick
    up the whole context and build alongside you.
 
@@ -99,7 +93,6 @@ it's still true because nobody's built it yet, not because it's gatekept).
 ## Support
 
 - One-off thanks: [buymeacoffee.com/chrispteemagician](https://buymeacoffee.com/chrispteemagician)
-- Ongoing: [patreon.com/chrisptee](https://www.patreon.com/chrisptee)
 - The wider ecosystem: [feelfamous.co.uk](https://feelfamous.co.uk)
 
 ---

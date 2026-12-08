@@ -10,8 +10,8 @@ pattern. Read this before writing any code.
 
 A minimal, working version of the pattern behind motor-oid, cannabin-oid,
 sail-oid, radi-oid, stamp-oid, and a dozen others: upload a photo, an AI
-identifies it; chat with a character who knows the subject; optional
-Patreon membership tiers; a security layer already wired in.
+identifies it; chat with a character who knows the subject; a security layer
+already wired in.
 
 Whoever forked this has a topic in mind (could be anything — guitars,
 houseplants, vintage toys, local wildlife) and wants your help turning the
@@ -42,8 +42,7 @@ exactly the kind of decision that should be discussed first, not assumed.
   own AI calls — that's a hard rule across the whole ecosystem, not a style
   preference. (You, the assistant helping build this, can obviously be
   Claude — the rule is about what the *deployed app* calls at runtime.)
-- **Patreon only for recurring memberships** — no Stripe/BMAC/Ko-fi
-  subscriptions. Buy Me a Coffee is fine for one-off thanks only.
+- **No membership wall.** Free to use; Buy Me a Coffee for thanks.
 - **Deploy = GitHub push → Netlify auto-deploy.** Never drag-and-drop deploy.
 - **AGPL v3 stays on the LICENSE file.** Don't relicense without the forker
   explicitly asking you to and understanding what that changes (see
@@ -93,16 +92,7 @@ functions through them the same way `analyze-image.js` and
 lockdown prompt prefix to "simplify" a function — it's there because
 earlier sessions found real attack vectors without it.
 
-**`patreon-auth.js` returns a signed session** (`netlify/functions/lib/verify-session.js`,
-added 2026-07-28) — added after a real, live bug elsewhere in this
-ecosystem where an unsigned `{isPro, tier}` object let anyone forge a
-Founder session in devtools. If you build a real feature that gates on
-`session.tier` (a gift generator, an admin panel, anything Founder-only),
-call `verifySession(session)` from that file FIRST and reject if it fails
-— never trust `tier`/`isPro` just because the client sent them. Set
-`SESSION_SIGNING_SECRET` in your Netlify env vars (falls back to
-`PATREON_CLIENT_SECRET` if unset, but a dedicated secret is better
-hygiene). Same rule applies to any other untrusted field before it's rendered on a
+Treat any field from the browser as untrusted before it is rendered on a
 page: this template always uses `.textContent`, never `.innerHTML`, for
 exactly this reason — keep that pattern for anything new you add.
 
